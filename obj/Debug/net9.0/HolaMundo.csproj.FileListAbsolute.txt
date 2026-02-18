@@ -1,0 +1,14 @@
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\bin\Debug\net9.0\HolaMundo.exe
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\bin\Debug\net9.0\HolaMundo.deps.json
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\bin\Debug\net9.0\HolaMundo.runtimeconfig.json
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\bin\Debug\net9.0\HolaMundo.dll
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\bin\Debug\net9.0\HolaMundo.pdb
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\HolaMundo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\HolaMundo.AssemblyInfoInputs.cache
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\HolaMundo.AssemblyInfo.cs
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\HolaMundo.csproj.CoreCompileInputs.cache
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\HolaMundo.dll
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\refint\HolaMundo.dll
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\HolaMundo.pdb
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\HolaMundo.genruntimeconfig.cache
+D:\Git\2026\AplEsp\HolaMundo\HolaMundo\obj\Debug\net9.0\ref\HolaMundo.dll
